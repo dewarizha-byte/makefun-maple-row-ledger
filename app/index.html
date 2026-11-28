@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maple Row Ledger</title>
+<meta name="description" content="A warm, crafted household ledger for the Hartley family: budgets, bills, goals and three months of spending on one quiet paper.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#/">
+      <span class="brand-mark">MR</span>
+      <span class="brand-text"><strong>Maple Row Ledger</strong><small>The Hartley family</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#/" data-route="/">Dashboard</a>
+      <a href="#/transactions" data-route="/transactions">Transactions</a>
+      <a href="#/budget" data-route="/budget">Budget</a>
+      <a href="#/goals" data-route="/goals">Goals</a>
+      <a href="#/bills" data-route="/bills">Bills</a>
+      <a href="#/reports" data-route="/reports">Reports</a>
+    </nav>
+    <p class="sidebar-note">Dana &amp; Morgan, Cedar Falls.<br>Updated through Nov 28, 2026.</p>
+  </aside>
+  <main id="app" tabindex="-1"></main>
+</div>
+<footer class="page-foot">Maple Row Ledger — a paper-and-ink household book, kept by hand, summed by machine.</footer>
+</body>
+</html>
